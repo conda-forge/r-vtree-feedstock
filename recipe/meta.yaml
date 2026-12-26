@@ -3,7 +3,7 @@
 
 package:
   name: r-vtree
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 35397e111972c5dbda81f3b648584562e97381edb5f2fb85d743b78563ac00ba
 
 build:
-  number: 1
+  number: 2
   noarch: generic
   rpaths:
     - lib/R/lib/
